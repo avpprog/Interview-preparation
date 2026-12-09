@@ -66,3 +66,33 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Compiled C/C++ files
+*.exe
+*.out
+*.o
+*.obj
+a.out
+build/
+bin/
+
+# Local testing
+test.cpp
+input.txt
+output.txt
+
+# VS Code local settings
+.vscode/
+
+# Python files
+__pycache__/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# OS-generated files
+.DS_Store
+Thumbs.db
